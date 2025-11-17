@@ -1,0 +1,737 @@
+Test Case Id,Test Case Title,Test Case Priority,Test Case Assignee,Test Run Latest Status,Test Run Title,Test Run ID
+TC-1113,working of the Login/Signup button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1114,Go on Get Started page and sign in it or go on signup page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1115,The test From Sign in button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1116,The test From OTP text filed,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1117,Test the Verify OTP for sign in,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1118,Register As Professional,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1119,Select Profession As a Doctor,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1120,Test from Upload Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1121,Prefix name dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1122,First name textfield,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1123,Middle Name Textfield,Low,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1124, Last name text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1125,Contact Number Textfield,Low,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1126,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1127,Test from Date of Birth text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1128,Test from Select Gender Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1129,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1130,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1131,Test from Proceed Button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1132,The test From Start Now button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1133,The Test From Category & Specialization,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1135,Test From Category Search Button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1136,Test From Next Button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1138,Test From Select Specialization page,High,Sarthak Gade,Retest,Test case of Registration as Doctor,TR-42
+TC-1139,Test from Next button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1143,Test from Upload Profile Picture module on Professional Details,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1144,test from Year of Experience text field  on Professional Details,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1145,Test from Short bio text Area Filed is on Professional Details,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1146,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1150,Test Case From Select Degree under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1152,Test Case From Enter University/Institute Name text field under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1154,Test Case From Passout Year under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1156,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1158,Test From Save Button Under the Qualification page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1160,"test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1161,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1162,Test Case From Main Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1164,Test From License & Registration Details is under Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1166,Test From Select License Authority Drop Down is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1167,Test from License Number Text Field is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1168,Test From Upload License Box which is under in License & Registration  Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1171,Test From Save Button is present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1174,Test From Cancel Button will should be present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1175,test From Parent Save Button is Present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1176,Test From Practice Location module is Present on Complete Profile navigation,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1178,verify the Add Location Button is under in Practice Location,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1180,Select the Location using the Search Location popup will present on Practice location page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1181,Test From Save button which is present on Practice location,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1222,Test From Identity Proof Module is under Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1224,verification Begin button under in to Identity Proof,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1225,Country Dropdown list is under into Identity Proof,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1227,Test From Select Button is under to  What country is your government ID from? page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1229,Test From Driver License is under into upload a photo ID page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1231,Test from State Id  Button under the Upload a Photo ID,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1232,Test From Passport Button IS under into Upload A Photo Id Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1233,Test From Passport Card is under the Upload a Photo id Page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1234,Test From Permanent resident Card is under into Upload a photo  id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1235,Test From Non Citizen Travel Document is under into the Upload a photo id page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1237,Test From Visa Button is under into Upload a Photo Id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1238,Test From Work Permit button is under into Upload a photo id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1241,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1242,Test From Upload a Photo button is under the Front of State ID button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1243,Test From Upload a photo button is under into Passport Page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1244,Test From Upload a photo button under into PassPort Card page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1246,Test From Upload A photo button is under into Permanent Resident Card page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1247,Test From Upload a photo button is under into Non-Citizen Travel Document Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1248,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1250,Test From Upload a Photo button is under into Work Permit page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1253,Test From Use this photo button under Driver License Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1254,Test From Use this photo button is under into State ID Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1255,Test From Use this photo button under into Passport Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1256,Test From Use this photo button id under into Passport Card Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1258,Test from Use this Photo Button is under into Permanent Resident Card Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1259,Test From Use this Photo button which is present on Non-Citizen Travel Document Page is under into Identity Proof page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1261,Test From Use this photo button whic is presnt on Visa Page is under into identity proof between Complete Profile page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1262,Test From Use this Photo button which is present on Work Permit Page is under into Identity Proof page between Complete Profile,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1265,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1277,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1278,Test From Retake button which is present on State ID page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1279,Test From Retake button which is present on Passport page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1281,Test From Retake button which is present on Passport Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1282,Test From Retake button which is present on Permanent Resident Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1283,"Test From Retake button which is present on Non-Citizen Travel Document page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1284,"Test From Retake button which is present on Visa page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1285,Test From Retake button which is present on work Permit page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1286,Test from Camera button which is present on Front of Passport Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1288,Test from Camera button which is present on Front of Passport Card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1289,Test from Camera button which is present on Front of Permanent Resident card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1291,Test from Camera button which is present on Front of Non-citizen Travel Document Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1292,Test from Camera button which is present on Front of Visa Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1293,Test from Camera button which is present on Front of Work Permit Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1295,Test From Add Bank Module is under into Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1296,Test From Select Bank Dropdown is under into Add Bank Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1297,Test From Bank Account Holder Name Textfiled which is under into Add Bank Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1299,Test From Bank Account Number text field is under into Add Bank Module.,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1300,Test From IFSC Code Text Field is under into Add Bank module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1301,Test From Bank Branch Name textfield is under into Bank account Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1303,Test From Save Button is under into Bank Account Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1305,Test from Submit button where in Complete profile button,Medium,Sarthak Gade,In Progress,Test case of Registration as Doctor,TR-42
+TC-1308,Acess the infocalling application,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1306,Test From I am a Professional page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1309,Test From Registration Now Button ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1312,Verify Lawyer button redirects to Profile Details page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1314,test from the drop down of the prefix name ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1316,Test from Upload Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1317,First name textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1318,Middle Name Textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1319,Last name text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1320,Test From Contact Number Textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1321,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1322,Test from Date of Birth text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1324,Test from Select Gender Dropdown,Medium,Sarthak Gade,Skipped,Registration Process of the Lawyer Professional,TR-43
+TC-1325,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1326,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1327,Test from Proceed Button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1328,The test From Start Now button to go on complete profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1330,The Test From Category & Specialization,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1333,Test From Category Search box textfield of the lawyer and visible and suggestion ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1341,Test From Category Options of the lawyer ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1342,Test From Next Button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1343,Test From Select Specialization page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1344,Test from Select Specialization Search textfield ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1345,Test from Next button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1346,Test from Upload Profile Picture module on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1348,Test from Year of Experience text field on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1349,Test from Short bio text Area Filed is on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1350,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1351,Test From Qualification navigation button in the Complete Profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1352,Test Case From Select Degree DropDown list under Qualification Module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1353,Test Case From Enter University/Institute Name text field under Qualification Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1355,Test Case From Passout Year Dropdown list under Qualification Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1356,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1358,Test From sub Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1359,"Test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1362,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1363,Test Case From Main Save Button Under the Qualification page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1364,Test From License & Registration Details navigation button is under Complete Profile,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1365,Test From Select License Authority Drop Down is under License & Registration Details Module,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1366,Test from License Number Text Field is under License & Registration Details Page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1367,Test From Upload License Box which is under in License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1368,Test From Sub Save Button is present on License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1370,Test From Cancel Button will should be present on License & Registration Details Page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1371,Test From Parent Save Button is Present on License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1372,Test From Practice Location Navigation button is Present on Complete Profile navigation,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1373,verify the Add Location Button is present on Practice Location,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1375,Test From Save button which is present on Practice location,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1376,Test From Identity Proof Navigation button is under Complete Profile,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1378,verification Begin button under in to Identity Proof,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1380,Country Dropdown list is under into Identity Proof,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1381,Test From Select Button is under to What country is your government ID from? page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1382,Test From Driver License button is under into upload a photo ID page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1393,Test from State Id Button is under into Upload a photo ID page ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1394,Test from Passport Button is under into Upload a photo ID page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1395,Test from Passport Card Button is  under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1396,Test From Permanent Resident card is under into Upload a photo id Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1398,Test From Non-citizen Travel Document is under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1399,Test from Visa button under into Upload a photo Id Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1400,Test From Work Permit Button is under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1401,Test From I saved my ID with Persona button is under into Getting started page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1403,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1404,Test From Upload a Photo button is under the Front of State ID button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1405,Test From Upload a photo button is under into Passport Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1406,Test From Upload a photo button under into PassPort Card page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1407,Test From Upload A photo button is under into Permanent Resident Card page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1408,Test From Upload a photo button is under into Non-Citizen Travel Document Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1409,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1410,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1411,Test From Use this photo button under Driver License Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1412,Test From Use this photo button is under into State ID Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1413,Test From Use this photo button under into Passport Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1414,Test From Use this photo button id under into Passport Card Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1416,Test from Use this Photo Button is under into Permanent Resident Card Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1417,Test From Use this Photo button which is present on Non-Citizen Travel Document Page is under into Identity Proof page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1418,Test From Use this photo button whic is presnt on Visa Page is under into identity proof between Complete Profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1419,Test From Use this Photo button which is present on Work Permit Page is under into Identity Proof page between Complete Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1420,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1421,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1422,Test From Retake button which is present on State ID page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1423,Test From Retake button which is present on Passport page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1425,Test From Retake button which is present on Passport Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1426,Test From Retake button which is present on Permanent Resident Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1427,Test From Retake button which is present on Non-Citizen Travel Document page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1428,Test From Retake button which is present on Visa page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1429,Test From Retake button which is present on work Permit page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1430,Test from Camera button which is present on Front of Passport Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1431,Test from Camera button which is present on Front of Passport Card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1432,Test from Camera button which is present on Front of Permanent Resident card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1433,Test from Camera button which is present on Front of Non-citizen Travel Document Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1434,Test from Camera button which is present on Front of Visa Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1435,Test from Camera button which is present on Front of Work Permit Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1436,Test From Add Bank Module is under into Complete Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1437,Test From Save Button is under into Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1438,Test from Submit button where in Complete profile button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1478,Test from Account number textfield is present on Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1479,Test from Bank name Text field is present on Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1480,Test from Branch Name textfield is present on Bank Account page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-2150,Verify the after click on doctor category in under Find a doctor module should be displayed Find a doctor page is accurate with location and category filter should be selected ,Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2164,verify the click on nearby professional and then click on find a doctor/lawyer should be taking the help of the backward button of the browser come to back home window and click on find  a doctor section and go on find a doctor page should be displayed li,Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2170,"verify the select category,location,and specialization should be displayed result as per the choosing filter",Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2171,verify the select category and rating should be displayed list of the professional as per filter refrence,Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2173,verify the select one category and specialisation and  again chnage the category should be professional will displayed as per category,Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2174,"verify the  experience filter selected after selecting location, category, specialisation and rating should be displayed professional list as per selected filter ",Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2183,Verify that clicking the 'Clear All' button resets all filter fields except for the location,High,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2185,Verify Category dropdown shows all categories and is selectable.,Medium,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-1113,working of the Login/Signup button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1114,Go on Get Started page and sign in it or go on signup page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1115,The test From Sign in button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1116,The test From OTP text filed,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1117,Test the Verify OTP for sign in,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1118,Register As Professional,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1119,Select Profession As a Doctor,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1120,Test from Upload Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1121,Prefix name dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1122,First name textfield,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1123,Middle Name Textfield,Low,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1124, Last name text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1125,Contact Number Textfield,Low,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1126,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1127,Test from Date of Birth text field,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1128,Test from Select Gender Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1129,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1130,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1131,Test from Proceed Button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1132,The test From Start Now button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1133,The Test From Category & Specialization,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1135,Test From Category Search Button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1136,Test From Next Button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1138,Test From Select Specialization page,High,Sarthak Gade,Retest,Test case of Registration as Doctor,TR-42
+TC-1139,Test from Next button,Critical,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1143,Test from Upload Profile Picture module on Professional Details,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1144,test from Year of Experience text field  on Professional Details,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1145,Test from Short bio text Area Filed is on Professional Details,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1146,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1150,Test Case From Select Degree under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1152,Test Case From Enter University/Institute Name text field under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1154,Test Case From Passout Year under Qualification Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1156,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1158,Test From Save Button Under the Qualification page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1160,"test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1161,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1162,Test Case From Main Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1164,Test From License & Registration Details is under Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1166,Test From Select License Authority Drop Down is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1167,Test from License Number Text Field is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1168,Test From Upload License Box which is under in License & Registration  Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1171,Test From Save Button is present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1174,Test From Cancel Button will should be present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1175,test From Parent Save Button is Present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1176,Test From Practice Location module is Present on Complete Profile navigation,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1178,verify the Add Location Button is under in Practice Location,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1180,Select the Location using the Search Location popup will present on Practice location page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1181,Test From Save button which is present on Practice location,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1222,Test From Identity Proof Module is under Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1224,verification Begin button under in to Identity Proof,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1225,Country Dropdown list is under into Identity Proof,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1227,Test From Select Button is under to  What country is your government ID from? page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1229,Test From Driver License is under into upload a photo ID page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1231,Test from State Id  Button under the Upload a Photo ID,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1232,Test From Passport Button IS under into Upload A Photo Id Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1233,Test From Passport Card is under the Upload a Photo id Page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1234,Test From Permanent resident Card is under into Upload a photo  id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1235,Test From Non Citizen Travel Document is under into the Upload a photo id page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1237,Test From Visa Button is under into Upload a Photo Id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1238,Test From Work Permit button is under into Upload a photo id,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1241,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1242,Test From Upload a Photo button is under the Front of State ID button,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1243,Test From Upload a photo button is under into Passport Page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1244,Test From Upload a photo button under into PassPort Card page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1246,Test From Upload A photo button is under into Permanent Resident Card page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1247,Test From Upload a photo button is under into Non-Citizen Travel Document Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1248,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1250,Test From Upload a Photo button is under into Work Permit page ,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1253,Test From Use this photo button under Driver License Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1254,Test From Use this photo button is under into State ID Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1255,Test From Use this photo button under into Passport Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1256,Test From Use this photo button id under into Passport Card Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1258,Test from Use this Photo Button is under into Permanent Resident Card Page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1259,Test From Use this Photo button which is present on Non-Citizen Travel Document Page is under into Identity Proof page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1261,Test From Use this photo button whic is presnt on Visa Page is under into identity proof between Complete Profile page,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1262,Test From Use this Photo button which is present on Work Permit Page is under into Identity Proof page between Complete Profile,High,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1265,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1277,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1278,Test From Retake button which is present on State ID page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1279,Test From Retake button which is present on Passport page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1281,Test From Retake button which is present on Passport Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1282,Test From Retake button which is present on Permanent Resident Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1283,"Test From Retake button which is present on Non-Citizen Travel Document page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1284,"Test From Retake button which is present on Visa page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1285,Test From Retake button which is present on work Permit page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1286,Test from Camera button which is present on Front of Passport Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1288,Test from Camera button which is present on Front of Passport Card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1289,Test from Camera button which is present on Front of Permanent Resident card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1291,Test from Camera button which is present on Front of Non-citizen Travel Document Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1292,Test from Camera button which is present on Front of Visa Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1293,Test from Camera button which is present on Front of Work Permit Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1295,Test From Add Bank Module is under into Complete Profile,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1296,Test From Select Bank Dropdown is under into Add Bank Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1297,Test From Bank Account Holder Name Textfiled which is under into Add Bank Module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1299,Test From Bank Account Number text field is under into Add Bank Module.,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1300,Test From IFSC Code Text Field is under into Add Bank module,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1301,Test From Bank Branch Name textfield is under into Bank account Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1303,Test From Save Button is under into Bank Account Page,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1305,Test from Submit button where in Complete profile button,Medium,Sarthak Gade,In Progress,Test case of Registration as Doctor,TR-42
+TC-1308,Acess the infocalling application,Medium,Sarthak Gade,Passed,Test case of Registration as Doctor,TR-42
+TC-1306,Test From I am a Professional page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1309,Test From Registration Now Button ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1312,Verify Lawyer button redirects to Profile Details page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1314,test from the drop down of the prefix name ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1316,Test from Upload Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1317,First name textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1318,Middle Name Textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1319,Last name text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1320,Test From Contact Number Textfield,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1321,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1322,Test from Date of Birth text field,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1324,Test from Select Gender Dropdown,Medium,Sarthak Gade,Skipped,Registration Process of the Lawyer Professional,TR-43
+TC-1325,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1326,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1327,Test from Proceed Button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1328,The test From Start Now button to go on complete profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1330,The Test From Category & Specialization,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1333,Test From Category Search box textfield of the lawyer and visible and suggestion ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1341,Test From Category Options of the lawyer ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1342,Test From Next Button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1343,Test From Select Specialization page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1344,Test from Select Specialization Search textfield ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1345,Test from Next button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1346,Test from Upload Profile Picture module on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1348,Test from Year of Experience text field on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1349,Test from Short bio text Area Filed is on Professional Details page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1350,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1351,Test From Qualification navigation button in the Complete Profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1352,Test Case From Select Degree DropDown list under Qualification Module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1353,Test Case From Enter University/Institute Name text field under Qualification Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1355,Test Case From Passout Year Dropdown list under Qualification Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1356,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1358,Test From sub Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1359,"Test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1362,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1363,Test Case From Main Save Button Under the Qualification page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1364,Test From License & Registration Details navigation button is under Complete Profile,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1365,Test From Select License Authority Drop Down is under License & Registration Details Module,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1366,Test from License Number Text Field is under License & Registration Details Page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1367,Test From Upload License Box which is under in License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1368,Test From Sub Save Button is present on License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1370,Test From Cancel Button will should be present on License & Registration Details Page,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1371,Test From Parent Save Button is Present on License & Registration Details Page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1372,Test From Practice Location Navigation button is Present on Complete Profile navigation,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1373,verify the Add Location Button is present on Practice Location,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1375,Test From Save button which is present on Practice location,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1376,Test From Identity Proof Navigation button is under Complete Profile,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1378,verification Begin button under in to Identity Proof,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1380,Country Dropdown list is under into Identity Proof,Low,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1381,Test From Select Button is under to What country is your government ID from? page,High,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1382,Test From Driver License button is under into upload a photo ID page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1393,Test from State Id Button is under into Upload a photo ID page ,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1394,Test from Passport Button is under into Upload a photo ID page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1395,Test from Passport Card Button is  under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1396,Test From Permanent Resident card is under into Upload a photo id Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1398,Test From Non-citizen Travel Document is under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1399,Test from Visa button under into Upload a photo Id Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1400,Test From Work Permit Button is under into Upload a photo id page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1401,Test From I saved my ID with Persona button is under into Getting started page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1403,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1404,Test From Upload a Photo button is under the Front of State ID button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1405,Test From Upload a photo button is under into Passport Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1406,Test From Upload a photo button under into PassPort Card page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1407,Test From Upload A photo button is under into Permanent Resident Card page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1408,Test From Upload a photo button is under into Non-Citizen Travel Document Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1409,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1410,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1411,Test From Use this photo button under Driver License Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1412,Test From Use this photo button is under into State ID Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1413,Test From Use this photo button under into Passport Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1414,Test From Use this photo button id under into Passport Card Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1416,Test from Use this Photo Button is under into Permanent Resident Card Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1417,Test From Use this Photo button which is present on Non-Citizen Travel Document Page is under into Identity Proof page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1418,Test From Use this photo button whic is presnt on Visa Page is under into identity proof between Complete Profile page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1419,Test From Use this Photo button which is present on Work Permit Page is under into Identity Proof page between Complete Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1420,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1421,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1422,Test From Retake button which is present on State ID page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1423,Test From Retake button which is present on Passport page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1425,Test From Retake button which is present on Passport Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1426,Test From Retake button which is present on Permanent Resident Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1427,Test From Retake button which is present on Non-Citizen Travel Document page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1428,Test From Retake button which is present on Visa page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1429,Test From Retake button which is present on work Permit page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1430,Test from Camera button which is present on Front of Passport Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1431,Test from Camera button which is present on Front of Passport Card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1432,Test from Camera button which is present on Front of Permanent Resident card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1433,Test from Camera button which is present on Front of Non-citizen Travel Document Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1434,Test from Camera button which is present on Front of Visa Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1435,Test from Camera button which is present on Front of Work Permit Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1436,Test From Add Bank Module is under into Complete Profile,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1437,Test From Save Button is under into Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1438,Test from Submit button where in Complete profile button,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1478,Test from Account number textfield is present on Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1479,Test from Bank name Text field is present on Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1480,Test from Branch Name textfield is present on Bank Account page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1481,Test from IFSC Code Textfield is present on Bank Account Page,Medium,Sarthak Gade,Passed,Registration Process of the Lawyer Professional,TR-43
+TC-1097,Acess the infocalling application,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1099,Select the location as Auto,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1100,Select the location As a manually,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1103,Search the location using Search Box,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1104,Verify the GPS ,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1108,Address of Building/House/Office Name Text field,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1109,Test from full address text filed,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1110,Test from pincode textfiled,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1111,verify the city text filed in address form,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1112, Test from save address button,Medium,Sarthak Gade,Passed,location,TR-45
+TC-1484,Verify the Select Professional page Responsiveness,Medium,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1485,verify the Profiles Details Page Responsiveness is under into Doctor module,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1487,verify the dashboard page's responsiveness ,Medium,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1489,verify the Complete profile page Responsive,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1490,verify the Setup page responsiveness,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1492,Verify the Appointments page responsive ,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1493,verify the clients page responsiveness,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1494,verify the client details page responsiveness is under into Clients modules,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1495,Verify the Booking Deatils page responsive is under into Clients Module,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1496,verify the Appointments mode page Responsiveness is under into Manage Availability Module ,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1498,verify the time slots page responsiveness is under into Online consolation module in the manage Availability,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1499,verify the setup online availability page responsiveness,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1501,verify the wallet Page Responsive ,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1502,verify the Profile page Responsiveness,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-1504,verify the Edit Profile page responsive is under into Profile module,Low,Sarthak Gade,Passed,Ui Testing,TR-46
+TC-2008,Install the InfoCalling mobile application,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2009,verify the Next button of the InfoCalling Mobile application,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2010,Verify the Skip All button,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2011,verify the country code dropdown list is stand on sign in page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2012,Verify the mobile number textfield as per country code wise,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2013,verify the Sign In button is enabled,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2014,Verify OTP button ,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2015,verify the Resend OTP,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2016,Verify the Register As a Professional button is stand on Sign up page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2017,verify the Register As a Doctor button is present on Select your profession page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2018,verify the Profiles Details page after click on Register As a doctor button in mobile application,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2019,First name textfield,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2020,Prefix name dropdown,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2021,Test from Upload Profile,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2022,Middle Name Textfield,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2023, Last name text field,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2024,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2025,Test from Proceed Button,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2026,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2027,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2028,Test from Select Gender Dropdown,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2029,The test From Start Now button,Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2030,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2032,The Test From Category & Specialization,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2033,Test From Select Specialization page,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2034,verify the upload profile photo is under into Category & Specialization module in mobile application,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2035,Verify the short bio textarea field is under into Category & Specialization module,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2036,Verify the Experience text field is under into Category & Specialization module,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2037,verify the Qualification & courses button is present on complete profile page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2038,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2039,Test Case From Select Degree under Qualification Module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2040,Test Case From Enter University/Institute Name text field under Qualification Module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2041,Test Case From Passout Year under Qualification Module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2042,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2043,Test Case From Main Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2044,"test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2045,Test From Save Button Under the Qualification page ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2046,Verify the License & Registration details button is present on Complete Profile page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2047,verify the add license button is present on License & Registration details Page also check spelling of the button,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2048,verify the License Authority dropdown list and select the option is present on License & Registration  details page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2049,verify the license number textfield is present on License & Registration details Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2050,Verify the upload certificate box is present on License & Registration Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2051,Test From Parent Save Button is Present on License & Registration Details Page,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2052,Test From Cancel Button will should be present on License & Registration Details Page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2053,Test From Sub Save Button is present on License & Registration Details Page,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2054,verify the practice location button is present on complete profile page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2055,verify the add location button is present on Practice location page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2056,verify the save button is present on practice location,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2057,verify the identity proof button is present on complete profile page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2058,verify the begin verify button is present on identity proof page,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2059,verify the country dropdown list is present on What country is your government ID from? in under identity module,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2060,verify the select button is present on What country is your government ID from? in under identity module,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2061,verify the Driver license button is present on Upload a Photo Id Page after click on select country ,Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2062,Test From Use this photo button under Driver License Page,High,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2063,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2064,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2065,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2066,Test Case from Get started button is under into identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2067,Test case from State id button is under into identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2068,test case from Passport button is under into identity module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2069,Test case from passport card button is under into identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2070,test case from Permanent Resident Card button is under into Identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2071,Test case from Non-citizen Travel Document button is under into Identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2072,Test case from Visa button is under into identity proof module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2073,Test case from Work permit button is under into identity module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2074,Test case from Add bank account navigation button is present on Complete Profile page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2075,Test case from bank dropdown list  is present on Add Bank Account page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2076,verify the functional work of the Bank Account Holder Name textfield is present on Add Bank Account Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2077,Test case from Bank Account Number Textfield is present on Add Bank Account Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2078,Test Case from IFSC Code textfield is present on Add Bank Account Page ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2079,Test case from Bank Branch name textfield is present on Add bank Account Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2080,Test Case from Submit For Verification button is present on Complete profile page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2081,Test from Appointments button is present on dashboard ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2082,Test From Withdraw money button is present on Wallet button,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2083,Test from bank account button is present on wallet module ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2084,Test from Wallet button is present on  Dashboard of the application,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2085,Test Case from serivce range button is present on home visit location section,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2086,Verify Qualification & Courses Section on profile page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2087,verify the go on appointment click on upcoming appointment click on booking details also click on mark as complete to processed button should be displayed OTP popup and check the guideline message and field be accurate,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2088,verify the save & cancel button is present on time slots frame,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2089,Verify Practice Location Information on the profile page ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2090,Verify the Content of the About Section on the Profile Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2091,Test from svg button is present on time slots,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2092,Verify the Functionality of the Reviews Tab on the Profile Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2093,Verify Overview Tab Loads Correctly,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2094,verify the edit timesolt option,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2095,Test from list button is present on time slot columns,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2096,Test from page button is present on clients page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2097,Test case from search box is present on clients page,Medium,Sarthak Gade,Retest,Test Run from Professional sides in android ,TR-50
+TC-2098,Test from Clients Buttons,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2099,Test from Manage Availability button ,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2100,"Verify the "" Edit profile"" section on Profile section.",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2101,"Verify ""Profile"" in Appointment Page",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2102,"Verify the ""Transaction Details & Payment Summary"" (Transaction details Page)",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2103,"Verify the Final Withdrawal Confirmation popup under the ""Withdraw Money"" section and check its alignment. Also, ensure the same is reflected correctly on the Wallet page",Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2104,"""Withdraw Money"" button under the Withdraw money popup ",High,Sarthak Gade,Untested,Test Run from Professional sides in android ,TR-50
+TC-2105,Verify that the 'Enter amount' field Under the Withdraw Money popup,High,Sarthak Gade,Untested,Test Run from Professional sides in android ,TR-50
+TC-2106,"Verify the ""Withdraw Money"" under the total balance section.",Critical,Sarthak Gade,Untested,Test Run from Professional sides in android ,TR-50
+TC-2107,"Verify the ""Remove Account"" Functionality Under the Wallet Section",Critical,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2108,"Verify the Functionality of the ""Remove Location"" Confirmation Pop-Up under the Home visit ",Low,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2109,"Verify the ""Add Location + "" Button under the Select location for home visit",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2110,"Verify ""Save & Next Button"" Under the Setup clinic availability Page.",Medium,Sarthak Gade,Retest,Test Run from Professional sides in android ,TR-50
+TC-2111,"Verify the ""Manage Consultation fees "" Under the Time slot Page  ",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2112,"Verify ""Add Time Slot "" under the  Setup Clinic Availability.",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2113,"Verify to the ""Office Visit""  On the Appointment  modes ",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2114,"Verify the ""Online Consultation"" Option Under Appointment Modes",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2115,Verify the functionality of the 'Cancelled' tab under the Appointments page.,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2116,Verify Functionality of  the “Completed” tab on the Appointments Page,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2117,Verify Functionality of 'Verify OTP' Button in Mark Session as Complete Module,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2118,Verify Functionality of ‘Mark Session as Complete’ using Client-Shared 6-Digit OTP,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2119,Verify Final Confirmation Step Functionality During Appointment Cancellation,Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2120,"Verify ""Cancel Appointment Reasons"" Under the Cancel Booking.",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2121,"Verify the ""Cancel Appointment"" button, Under the Booking Details.",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2122,"Verify ""Booking Details"" Button under the Upcoming Module",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2123,"Verify the ""Completed"" Module in the Profile section ",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2124,"Verify the ""Upcoming"" Module Under the Appointment page",Medium,Sarthak Gade,Passed,Test Run from Professional sides in android ,TR-50
+TC-2177,"Ensure that when the price range is manually modified via the text input fields, the list of professionals updates to reflect the new range.",Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2179,"Verify that applying all required filters displays the list of professionals, sorted by their lowest price",Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2190,Verify that the distance from the selected location to the professional is correctly calculated and displayed,Critical,Sarthak Gade,Passed,Professional Booking filters,TR-52
+TC-2203,.verify the mobile number text field should be working properly and placeholder message format will proper,Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2204,verify the Sign In button should be working properly and the button name is proper in format,Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2206,verify the Sign Up page should be all spellings format of the word and buttons proper,Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2207,verify the spellings and format of the should be proper on Profile Details page,Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2209,verify the Spellings and fromat between two words should be proper on complete Profile module,Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2211,"verify the Add Qualification module should be proper in alignment,spelling,word format  in mobile application",Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2215,"verify the Getting Started page should be proper in Spellings,links,and professional format in mobile",Low,Sarthak Gade,Passed,Ui From professional sode in mobile application,TR-55
+TC-2222,verify the click on online consultation option should be opened book slot page,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2223,verify the format of the spelling on book slot page should be proper,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2224, verify the after fell all details should be Book Appointment button enable and functionally workable,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2225,verify the after click on Book Appointment button Booking Summary page should be come,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2226,.verify the content message on Booking summary page should be proper(fail - the note sentence is not a professional,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2227, verify the functional work of the pay button after click on button go on card page. and check on button the price of consultation is accurate,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2228, verify the enter all card details the details should be accepted. also move the mouse cursor on pay button mouse hover should be work and click on button go on booking summary page,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2229,verify the note about security message should be proper in card section,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2230,verify the Booking Successful message should comes in professional format,Medium,Sarthak Gade,Passed,Booking Module In web application ,TR-56
+TC-2231,verify the functional work of the Use InfoPhone to connect with doctor button should be proper,Medium,Sarthak Gade,Skipped,Booking Module In web application ,TR-56
+TC-2232,verify the refund message should be grammatically proper and also professionally,Medium,Sarthak Gade,Skipped,Booking Module In web application ,TR-56
+TC-2233, verify the click on get invoice copy link should be functionally work and download the pdf,Medium,Sarthak Gade,Retest,Booking Module In web application ,TR-56
+TC-2235,verify the Need Help? and Report link should be functionally work,Medium,Sarthak Gade,Retest,Booking Module In web application ,TR-56
+TC-1097,Acess the infocalling application,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1099,Select the location as Auto,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1100,Select the location As a manually,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1103,Search the location using Search Box,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1104,Verify the GPS ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1108,Address of Building/House/Office Name Text field,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1109,Test from full address text filed,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1110,Test from pincode textfiled,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1111,verify the city text filed in address form,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1112, Test from save address button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1113,working of the Login/Signup button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1114,Go on Get Started page and sign in it or go on signup page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1115,The test From Sign in button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1116,The test From OTP text filed,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1117,Test the Verify OTP for sign in,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1118,Register As Professional,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1119,Select Profession As a Doctor,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1120,Test from Upload Profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1121,Prefix name dropdown,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1122,First name textfield,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1123,Middle Name Textfield,Low,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1124, Last name text field,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1125,Contact Number Textfield,Low,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1126,The test from Enter Email Text field,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1127,Test from Date of Birth text field,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1128,Test from Select Gender Dropdown,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1129,Test from Select Spoken languages Dropdown,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1130,Test from Select Country Dropdown,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1131,Test from Proceed Button,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1132,The test From Start Now button,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1133,The Test From Category & Specialization,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1135,Test From Category Search Button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1136,Test From Next Button,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1138,Test From Select Specialization page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1139,Test from Next button,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1143,Test from Upload Profile Picture module on Professional Details,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1144,test from Year of Experience text field  on Professional Details,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1145,Test from Short bio text Area Filed is on Professional Details,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1146,Test from Save button under Category & Specialization Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1150,Test Case From Select Degree under Qualification Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1152,Test Case From Enter University/Institute Name text field under Qualification Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1154,Test Case From Passout Year under Qualification Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1156,Test From Upload Certificate Box Under Qualification module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1158,Test From Save Button Under the Qualification page ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1160,"test from ""Cancel"" button which is under Qualification module",Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1161,Test From Add Qualification button is under Qualification page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1162,Test Case From Main Save Button Under the Qualification page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1164,Test From License & Registration Details is under Complete Profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1166,Test From Select License Authority Drop Down is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1167,Test from License Number Text Field is under License & Registration Details Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1168,Test From Upload License Box which is under in License & Registration  Details Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1171,Test From Save Button is present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1174,Test From Cancel Button will should be present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1175,test From Parent Save Button is Present on License & Registration Details Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1176,Test From Practice Location module is Present on Complete Profile navigation,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1178,verify the Add Location Button is under in Practice Location,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1180,Select the Location using the Search Location popup will present on Practice location page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1181,Test From Save button which is present on Practice location,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1222,Test From Identity Proof Module is under Complete Profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1224,verification Begin button under in to Identity Proof,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1225,Country Dropdown list is under into Identity Proof,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1227,Test From Select Button is under to  What country is your government ID from? page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1229,Test From Driver License is under into upload a photo ID page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1231,Test from State Id  Button under the Upload a Photo ID,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1232,Test From Passport Button IS under into Upload A Photo Id Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1233,Test From Passport Card is under the Upload a Photo id Page ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1234,Test From Permanent resident Card is under into Upload a photo  id,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1235,Test From Non Citizen Travel Document is under into the Upload a photo id page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1237,Test From Visa Button is under into Upload a Photo Id,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1238,Test From Work Permit button is under into Upload a photo id,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1241,Test from Upload a photo button is under into the Driver licenses,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1242,Test From Upload a Photo button is under the Front of State ID button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1243,Test From Upload a photo button is under into Passport Page ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1244,Test From Upload a photo button under into PassPort Card page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1246,Test From Upload A photo button is under into Permanent Resident Card page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1247,Test From Upload a photo button is under into Non-Citizen Travel Document Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1248,Test From Upload a photo Button is under into Visa page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1250,Test From Upload a Photo button is under into Work Permit page ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1253,Test From Use this photo button under Driver License Page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1254,Test From Use this photo button is under into State ID Page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1255,Test From Use this photo button under into Passport Page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1256,Test From Use this photo button id under into Passport Card Page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1258,Test from Use this Photo Button is under into Permanent Resident Card Page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1259,Test From Use this Photo button which is present on Non-Citizen Travel Document Page is under into Identity Proof page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1261,Test From Use this photo button whic is presnt on Visa Page is under into identity proof between Complete Profile page,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1262,Test From Use this Photo button which is present on Work Permit Page is under into Identity Proof page between Complete Profile,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1265,Test From Retake button which is present on Driver License page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1277,Test from Camera button which is present on Front of Driver License Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1278,Test From Retake button which is present on State ID page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1279,Test From Retake button which is present on Passport page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1281,Test From Retake button which is present on Passport Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1282,Test From Retake button which is present on Permanent Resident Card page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1283,"Test From Retake button which is present on Non-Citizen Travel Document page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1284,"Test From Retake button which is present on Visa page is under into Identity Proof between Complete profile	",Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1285,Test From Retake button which is present on work Permit page is under into Identity Proof between Complete profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1286,Test from Camera button which is present on Front of Passport Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1288,Test from Camera button which is present on Front of Passport Card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1289,Test from Camera button which is present on Front of Permanent Resident card Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1291,Test from Camera button which is present on Front of Non-citizen Travel Document Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1292,Test from Camera button which is present on Front of Visa Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1293,Test from Camera button which is present on Front of Work Permit Page is under into Identity Proof module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1295,Test From Add Bank Module is under into Complete Profile,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1296,Test From Select Bank Dropdown is under into Add Bank Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1297,Test From Bank Account Holder Name Textfiled which is under into Add Bank Module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1299,Test From Bank Account Number text field is under into Add Bank Module.,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1300,Test From IFSC Code Text Field is under into Add Bank module,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1301,Test From Bank Branch Name textfield is under into Bank account Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1303,Test From Save Button is under into Bank Account Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1305,Test from Submit button where in Complete profile button,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1308,Acess the infocalling application,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-1448,Test from Manage Availability button ,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1455,Test from Clients Buttons,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1456,Test case from search box is present on clients page,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1457,Test from page button is present on clients page,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1458,Test from list button is present on time slot columns,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1459,verify the edit timesolt option,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1462,Test from svg button is present on time slots,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1465,verify the save & cancel button is present on time slots frame,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1466,test from back button is present on left top side in the manage availability module,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1468,Test Case from serivce range button is present on home visit location section,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1469,Test from Wallet button is present on  Dashboard of the application,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1470,Test from bank account button is present on wallet module ,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1471,Test From Withdraw money button is present on Wallet button,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-1472,Test from Appointments button is present on dashboard ,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2092,Verify the Functionality of the Reviews Tab on the Profile Page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2150,Verify the after click on doctor category in under Find a doctor module should be displayed Find a doctor page is accurate with location and category filter should be selected ,Critical,Sarthak Gade,Failed,Retesting on Firefox,TR-59
+TC-2151,verify the after enabling the find a doctor page as per the filter the list of the doctor should be displayed ,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2159,verify the location fileder is selected as per the filter the professional will displayed,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2160,verify the without select location the professional will comes in list or not and click on clear all button and check result,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2161,Verify the enter the only location in location filter and should be displayed the professional as per location ,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2163,verify the location select in location filter should be displayed near by professional and those are professional also displayed is multiple location,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2164,verify the click on nearby professional and then click on find a doctor/lawyer should be taking the help of the backward button of the browser come to back home window and click on find  a doctor section and go on find a doctor page should be displayed li,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2166,verify the select the category after click on find a doctor section should be check the the filter is automatically will be selected,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2167,verify the click on clear all button and select only category and check as per category the list of the professionals should come also the specialization field also act like category ,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2169,verify the select the location and category should be displayed listed as per the location and category,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2170,"verify the select category,location,and specialization should be displayed result as per the choosing filter",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2171,verify the select category and rating should be displayed list of the professional as per filter refrence,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2173,verify the select one category and specialisation and  again chnage the category should be professional will displayed as per category,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2174,"verify the  experience filter selected after selecting location, category, specialisation and rating should be displayed professional list as per selected filter ",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2175,verify the selecting location range should be display the professionals between Location range,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2176,"Ensure that, after selecting a category, the price range filter reflects the appropriate predefined range for that category.",Critical,Sarthak Gade,Unknown,Retesting on Firefox,TR-59
+TC-2177,"Ensure that when the price range is manually modified via the text input fields, the list of professionals updates to reflect the new range.",Critical,Sarthak Gade,Unknown,Retesting on Firefox,TR-59
+TC-2179,"Verify that applying all required filters displays the list of professionals, sorted by their lowest price",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2180,"Ensure that when selecting the Online, Clinic, Home, or All options, the professionals displayed correspond to the selected consultation modeEnsure that when selecting the Online, Clinic, Home, or All options, the professionals displayed correspond to the",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2181,"Verify that the consultation price displayed for each professional is accurate based on the selected mode: Online, Clinic, Home, or All.",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2183,Verify that clicking the 'Clear All' button resets all filter fields except for the location,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2184,"Verify ""Starting from ₹"" value is correctly shown",Low,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2185,Verify Category dropdown shows all categories and is selectable.,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2189,"Verify that each professional card displays the correct name, title, specialization, experience, distance, and booking button.",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2190,Verify that the distance from the selected location to the professional is correctly calculated and displayed,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2191,"Verify that clicking the ""Book Now"" button opens the correct booking flow for the selected professional.",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2192,"Verify that ratings and reviews are displayed correctly for each professional, or show zero if none exist",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2193,Verify that the profile image or initials placeholder is displayed for professionals with no uploaded photo,High,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2194,"-	Clicking on find a doctor d it should be open drop down of the catergories.clicking on any category it fetch to filter screen",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2195,"-	Clicking on find a lawyer it should be open drop down of the catergories.clicking on any category it fetch to filter screen",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2196,"-	On click on nearby professional click on doctor and layer map Screen enabled ",Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2197,Searching in emaregency flow it should show near by next available ,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2198, verify enter professional name in search box and Click on profile a proper profile should be available,Critical,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2222,verify the click on online consultation option should be opened book slot page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2223,verify the format of the spelling on book slot page should be proper,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2224, verify the after fell all details should be Book Appointment button enable and functionally workable,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2225,verify the after click on Book Appointment button Booking Summary page should be come,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2226,.verify the content message on Booking summary page should be proper(fail - the note sentence is not a professional,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2227, verify the functional work of the pay button after click on button go on card page. and check on button the price of consultation is accurate,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2228, verify the enter all card details the details should be accepted. also move the mouse cursor on pay button mouse hover should be work and click on button go on booking summary page,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2229,verify the note about security message should be proper in card section,Medium,Sarthak Gade,Passed,Retesting on Firefox,TR-59
+TC-2230,verify the Booking Successful message should comes in professional format,Medium,Sarthak Gade,Untested,Retesting on Firefox,TR-59
+TC-2231,verify the functional work of the Use InfoPhone to connect with doctor button should be proper,Medium,Sarthak Gade,Failed,Retesting on Firefox,TR-59
+TC-2232,verify the refund message should be grammatically proper and also professionally,Medium,Sarthak Gade,Failed,Retesting on Firefox,TR-59
+TC-2233, verify the click on get invoice copy link should be functionally work and download the pdf,Medium,Sarthak Gade,Failed,Retesting on Firefox,TR-59
+TC-2235,verify the Need Help? and Report link should be functionally work,Medium,Sarthak Gade,Failed,Retesting on Firefox,TR-59
